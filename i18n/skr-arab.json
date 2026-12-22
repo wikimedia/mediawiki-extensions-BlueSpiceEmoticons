@@ -1,0 +1,11 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"bs-emoticons-desc": "متن وچ ایموٹیکن تصویراں وانگوں ݙکھیندے",
+	"bs-emoticons-error-validation-missing-symbol": "سطر $1 وچ غلطی: تصویر \"$2\" کیتے کُئی نشان کائنی۔",
+	"bs-emoticons-error-validation-imagename": "سطر $1 وچ غلطی: تصویر دا ناں \"$2\" درست کائنی۔",
+	"bs-emoticons-error-validation-symbol": "سطر $1 وچ غلطی: نشان \"$2\" درست کائنی۔ ایہ ݙو توں ݙاہ اکھراں دے وچ ہووݨا چاہیدے۔"
+}
